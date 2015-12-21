@@ -5,3 +5,5 @@ By default, the Google user account that created the Google Developer Console pr
 3. Select _Add Member_ 
 4. Enter the required fields. Note that view access is sufficient to grant access.
 5. The user should receive an invitation to join the project. Once accepted they will have access to the admin page on your GAEmes instance.
+
+More information can be found [here](https://cloud.google.com/compute/docs/access/access).
